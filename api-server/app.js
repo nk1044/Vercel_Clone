@@ -32,3 +32,4 @@ app.get('/api/v1/health-check', (req, res) => res.send('ok'));
 
 
 export default app;
+// night-crew smoke test: safe to delete
